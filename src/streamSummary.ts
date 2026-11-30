@@ -1,4 +1,4 @@
-import type { LaplaceEvent, RedEnvelopeStart } from '@laplace.live/event-types'
+import type { LaplaceEvent, RedEnvelopeStart } from '@laplace.live/chat-sdk'
 
 import type { RoomConfig } from './types'
 
