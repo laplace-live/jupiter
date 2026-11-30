@@ -15,7 +15,7 @@
   "dependencies": {
     "@laplace.live/chat-sdk": "^1.0.0",
     "@laplace.live/event-bridge-sdk": "^1.2.2",
-    "@mtcute/bun": "0.32.3"
+    "@mtcute/bun": "0.32.8"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.14",
