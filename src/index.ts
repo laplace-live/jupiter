@@ -1,5 +1,5 @@
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import { LaplaceEventBridgeClient } from '@laplace.live/event-bridge-sdk'
-import type { LaplaceEvent } from '@laplace.live/event-types'
 import { TelegramClient } from '@mtcute/bun'
 import type { CommonSendParams } from '@mtcute/bun/methods.js'
 import { md } from '@mtcute/markdown-parser'

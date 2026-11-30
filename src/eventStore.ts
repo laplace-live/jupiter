@@ -1,4 +1,4 @@
-import type { Message } from '@laplace.live/event-types'
+import type { Message } from '@laplace.live/chat-sdk'
 
 export class EventStore {
   private events: Message[] = []

@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test'
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import { md } from '@mtcute/markdown-parser'
 
 import { SessionStats } from './streamSummary'
@@ -414,7 +414,7 @@ test('SessionManager: clearAllTimers cancels a pending summary', async () => {
 
 test('SessionManager: handles the SDK firing live-start twice on a real start', async () => {
   // Bilibili always fires live-start twice at the start of a stream
-  // (see @laplace.live/event-types live-start.ts: "开播事件必会触发两次").
+  // (see @laplace.live/chat-sdk events/live-start.ts: "开播事件必会触发两次").
   const { calls, manager } = makeManager()
   manager.handle(100, ev('live-start', { timestampNormalized: 1_000, initial: true }))
   manager.handle(100, ev('live-start', { timestampNormalized: 1_002 })) // second fire, no initial
