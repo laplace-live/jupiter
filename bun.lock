@@ -5,7 +5,7 @@
     "": {
       "name": "laplace-jupiter",
       "dependencies": {
-        "@laplace.live/chat-sdk": "^1.0.0",
+        "@laplace.live/chat-sdk": "^1.0.1",
         "@laplace.live/event-bridge-sdk": "^1.2.2",
         "@mtcute/bun": "0.32.3",
       },
@@ -82,7 +82,7 @@
 
     "@fuman/utils": ["@fuman/utils@0.0.21", "", {}, "sha512-2N5bPK18uGgZRans+ZQ33SE+xSGj4BZNnJbSUnGdH/i4ADTdz/ziC/16Qy3/Jqzbrwr21IpuKObnELp8DDfkDQ=="],
 
-    "@laplace.live/chat-sdk": ["@laplace.live/chat-sdk@1.0.0", "", { "dependencies": { "@bufbuild/protobuf": "^2.17.0", "@laplace.live/internal": "^1.3.42", "@laplace.live/ws": "^8.2.0" } }, "sha512-Eo0guXVSQ4eQLMrK+bHRWXpQbzQNfRQU7ZB5ms/+bKjUSbP++E/JXRP+PjYVc0h/+1Oxt+rZZLY9gUbUYwjoGg=="],
+    "@laplace.live/chat-sdk": ["@laplace.live/chat-sdk@1.0.1", "", { "dependencies": { "@bufbuild/protobuf": "^2.17.0", "@laplace.live/internal": "^1.3.42", "@laplace.live/ws": "^8.2.0" } }, "sha512-AiDZ9EEfPUHB0Sk7z2dIQjw2f6h35cvQey1uH9fSO+xUXp9YIK17YcclJm3Pp/S3pQpFl9e7Rdu44EZY81ef4w=="],
 
     "@laplace.live/event-bridge-sdk": ["@laplace.live/event-bridge-sdk@1.2.2", "", { "dependencies": { "@laplace.live/event-types": "^2.0.21" } }, "sha512-kW9bueXjk6fNbLdEERA2p09zuprwSDMyA0rlT7wpWCnWykRsAsMHJiEMKfsCw6s7++Lf/fLz72f4XiV4ZwklVw=="],
 
